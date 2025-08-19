@@ -1,0 +1,18 @@
+# ML Project
+
+This repository is intended for work related to an ML Project.
+
+## Getting Started
+
+- Clone the repository to your local machine.
+- Add your machine learning code, data, and documentation.
+
+## Structure
+
+- Place scripts in the `src/` directory.
+- Place datasets in the `data/` directory.
+- Add project documentation in this README.
+
+## Contributing
+
+Feel free to open issues or pull requests to contribute to this ML project.
